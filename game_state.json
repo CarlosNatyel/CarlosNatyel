@@ -19,7 +19,16 @@
       "."
     ],
     [
-      "R",
+      ".",
+      ".",
+      ".",
+      ".",
+      ".",
+      ".",
+      "."
+    ],
+    [
+      ".",
       ".",
       ".",
       ".",
@@ -28,17 +37,8 @@
       "."
     ],
     [
-      "R",
-      "R",
       ".",
       ".",
-      ".",
-      ".",
-      "."
-    ],
-    [
-      "R",
-      "Y",
       ".",
       ".",
       ".",
@@ -46,68 +46,18 @@
       "."
     ],
     [
-      "R",
-      "Y",
-      "Y",
-      "Y",
+      ".",
+      ".",
+      ".",
+      ".",
       ".",
       ".",
       "."
     ]
   ],
   "current_player": "R",
-  "status": "finished",
-  "winner": "R",
-  "move_history": [
-    {
-      "player": "R",
-      "column": 1,
-      "row": 6
-    },
-    {
-      "player": "Y",
-      "column": 2,
-      "row": 6
-    },
-    {
-      "player": "R",
-      "column": 1,
-      "row": 5
-    },
-    {
-      "player": "Y",
-      "column": 2,
-      "row": 5
-    },
-    {
-      "player": "R",
-      "column": 2,
-      "row": 4
-    },
-    {
-      "player": "Y",
-      "column": 3,
-      "row": 6
-    },
-    {
-      "player": "R",
-      "column": 1,
-      "row": 4
-    },
-    {
-      "player": "Y",
-      "column": 4,
-      "row": 6
-    },
-    {
-      "player": "R",
-      "column": 1,
-      "row": 3
-    }
-  ],
-  "last_move": {
-    "player": "R",
-    "column": 1,
-    "row": 3
-  }
+  "status": "in_progress",
+  "winner": null,
+  "move_history": [],
+  "last_move": null
 }
