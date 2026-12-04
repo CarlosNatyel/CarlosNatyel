@@ -50,14 +50,24 @@
       ".",
       ".",
       ".",
-      ".",
+      "R",
       ".",
       "."
     ]
   ],
-  "current_player": "R",
+  "current_player": "Y",
   "status": "in_progress",
   "winner": null,
-  "move_history": [],
-  "last_move": null
+  "move_history": [
+    {
+      "player": "R",
+      "column": 5,
+      "row": 6
+    }
+  ],
+  "last_move": {
+    "player": "R",
+    "column": 5,
+    "row": 6
+  }
 }
