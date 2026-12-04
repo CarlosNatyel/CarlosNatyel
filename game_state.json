@@ -52,12 +52,12 @@
       "R",
       "R",
       "R",
-      "."
+      "R"
     ]
   ],
   "current_player": "R",
-  "status": "in_progress",
-  "winner": null,
+  "status": "finished",
+  "winner": "R",
   "move_history": [
     {
       "player": "R",
@@ -108,11 +108,16 @@
       "player": "Y",
       "column": 4,
       "row": 5
+    },
+    {
+      "player": "R",
+      "column": 7,
+      "row": 6
     }
   ],
   "last_move": {
-    "player": "Y",
-    "column": 4,
-    "row": 5
+    "player": "R",
+    "column": 7,
+    "row": 6
   }
 }
